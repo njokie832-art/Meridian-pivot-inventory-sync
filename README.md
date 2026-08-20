@@ -1,1 +1,1 @@
-# The-Meridian-Pivot---Northstar-Retail.-co
+# Meridian pivot inventory sync
