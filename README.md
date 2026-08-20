@@ -1,4 +1,4 @@
-Meridian Pivot Inventory Sync
+Meridian Pivot Inventory Sync.
 A 1-week industry working simulation evaluating independent learning under pressure, architectural refactoring, and peer-rated adaptability
 Project Overview & Scenario
 Client:Northstar Retail Co. 
